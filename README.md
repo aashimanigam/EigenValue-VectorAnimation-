@@ -1,2 +1,7 @@
 # EigenValue-VectorAnimation-
 A beautiful 2D &amp; 3D visualization of Eigenvalues and Eigenvectors created using ManimCE and Python
+ Visualizing Linear Algebra: Eigenvalues & EigenvectorsA high-quality mathematical animation exploring the intuition behind Eigenvalues and Eigenvectors using Python. This project demonstrates how matrices transform space and why certain vectors remain "special" during these transformations.🚀 OverviewThis project was developed in Google Colab using the Manim Community Edition engine. It covers:2D Transformations: Visualizing how a matrix stretches and squashes the coordinate plane.Eigenvector Intuition: Identifying vectors that do not knock off their span (line of action).3D Scaling: Extending linear transformations into three-dimensional space.Real-world Metaphors: Using the "River Current" analogy to make abstract math accessible.
+ 🛠️ Technical StackBackend & RenderingLanguage: PythonAnimation Engine: Manim Community Edition (ManimCE)Math Rendering: LaTeX (via TeX Live)Video Processing: FFmpegCore LibrariesFFmpeg: Essential for video encoding and playback.Cairo & Pango: For high-quality vector graphics and text rendering.TeX Live (Full Suite): Required for rendering mathematical formulas (e.g., $A\vec{x} = \lambda\vec{x}$).dvisvgm: Converts LaTeX equations into SVG format for animations.
+ Credits
+Created by: Aashima Nigam
+Tools used: Google Colab, ManimCE
